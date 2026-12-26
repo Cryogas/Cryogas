@@ -1,8 +1,11 @@
 - 👋 Hi, I’m @Cryogas
 - 👀 I’m interested in coding
 - 🌱 I’m currently learning Python 
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me? email hgthelim@gmail.com
+- 💞️ I’m looking to collaborate on cybersecurity / software engineering projects!
+
+```
+Coding is to create solutions to make the world a better place, not worst
+```
 
 <!---
 Cryogas/Cryogas is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
